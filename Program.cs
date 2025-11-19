@@ -46,7 +46,7 @@ namespace Event_Log
                 throw new InvalidOperationException("Los numeros no pueden ser iguales");
             }
             //throw new ArgumentException("Error generado por mi ");
-
+            //HOLA COMO TE VA
             Console.WriteLine($"Result: {num1 }  + {num2} = {myfloat}");
         }
 
