@@ -12,3 +12,4 @@ C:\Users\admin\Documents\VISUAL\CPF6\POO\Persona\EventLog\Event Log\Event Log\ob
 C:\Users\admin\Documents\VISUAL\CPF6\POO\Persona\EventLog\Event Log\Event Log\obj\Debug\net8.0\Event Log.pdb
 C:\Users\admin\Documents\VISUAL\CPF6\POO\Persona\EventLog\Event Log\Event Log\obj\Debug\net8.0\Event Log.genruntimeconfig.cache
 C:\Users\admin\Documents\VISUAL\CPF6\POO\Persona\EventLog\Event Log\Event Log\obj\Debug\net8.0\ref\Event Log.dll
+C:\Users\admin\Documents\VISUAL\CPF6\POO\Persona\EventLog\Event Log\Event Log\obj\Debug\net8.0\Event Log.sourcelink.json
