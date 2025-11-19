@@ -47,6 +47,7 @@ namespace Event_Log
             }
             //throw new ArgumentException("Error generado por mi ");
             //HOLA COMO TE VA
+            //RAMA NUEVA 235
             Console.WriteLine($"Result: {num1 }  + {num2} = {myfloat}");
         }
 

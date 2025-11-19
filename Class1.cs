@@ -41,6 +41,7 @@ namespace Event_Log
                 {
                     // Handle potential errors during logging itself (e.g., file access issues)
                     Console.WriteLine($"Error during logging: {logEx.Message}");
+                    //RAMA NUEVA 235
                 }
             }
         }
